@@ -51,7 +51,7 @@
 | --- | --- | --- | --- |
 | [React 发光边框动效组件：Border Beam](../01-界面设计/动效/React发光边框动效组件-Border-Beam-2026-07-07.md) | 现有 CTA 或卡片的环绕发光边框；只做局部强调。 | 视觉参考 | 源码入口待确认 |
 | [React 微交互与过渡组件库：Amicro](../01-界面设计/动效/React微交互与过渡组件库-Amicro-2026-08-23.md) | React 过渡原语和 ARC、CoverFlow 卡片编排。 | 复制源码；视觉参考 | React 与 Motion |
-| [Web 过渡动效参考库：Transitions.dev](../01-界面设计/动效/Web过渡动效参考库-Transitions-dev-2026-07-07.md) | 复制 CSS 过渡配方，调整进入、退出与切换节奏。 | 视觉参考；复制代码；读取 Skill | Skill 入口需另核实 |
+| [Web 过渡动效参考库：Transitions.dev](01-界面设计/动效/Web过渡动效参考库-Transitions-dev-2026-07-07.md) | 组件进退场过渡配方；给 Codex 装动效 Skill；项目动效打分体检。 | 复制 CSS/React 或装免费 Skill；npx transitions-agent 扫描修复 | 51 免费/15 Pro，Pro $12/月；仓库许可未明示 |
 | [灵感 Header 动效：Dynamic Island](../01-界面设计/动效/灵感Header动效-Dynamic-Island-2026-07-06.md) | 胶囊 Header 形变的视频参考，供提取交互规格。 | 视觉参考 | 不是现成源码 |
 | [网页动画库：Motion](../01-界面设计/动效/网页动画库-Motion-2026-08-22.md) | 底层布局、拖拽和滚动动画引擎，区分 JS、React、Vue。 | 安装依赖 | 按目标框架选 API |
 | [CSS 动画按钮库：Animated Buttons](../01-界面设计/按钮/CSS动画按钮库-Animated-Buttons-2026-07-16.md) | 单个 CTA 的 hover、按下等 CSS 按钮效果。 | 视觉参考；复制代码 | 业务状态需连接 |

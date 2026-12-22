@@ -1,6 +1,6 @@
 # AI 选材索引
 
-更新：2026-10-24。当前覆盖 123 张收藏；按主要任务分组，每张只列一次。这里用于初筛，最终选择必须读取原卡的「AI 选用指南」。跨分类搜索可用英文名称、别名和原卡的检索词。
+更新：2026-10-24。当前覆盖 127 张收藏；按主要任务分组，每张只列一次。这里用于初筛，最终选择必须读取原卡的「AI 选用指南」。跨分类搜索可用英文名称、别名和原卡的检索词。
 
 先读[AI 使用入口](../AI使用入口.md)；逐卡证据与缺口见[核查报告](./AI选材核查报告.md)。工作日志单独使用[工作索引](./工作索引.md)。
 
@@ -83,6 +83,10 @@
 | [动画 React 组件库：beUI](../01-界面设计/组件/动画React组件库-beUI-2026-09-16.md) | registry 源码，突出 Agent 工具审批、结果与金融数据组件；245 React+100 React Native。 | shadcn CLI 装源码；MCP/Agent Skill 让 Agent 自己拉 | MIT 核心免费；Pro 534 件 $179 终身 |
 | [交互 React 组件库：Bencho](../01-界面设计/组件/交互React组件库-Bencho-2026-12-22.md) | 有手感的微交互块（按手势分类）、UI 音效、交互灵感墙。 | 官网把玩调参后复制源码；Pro 经 MCP 拉组件 | 免费块 MIT（41 块开源）；Pro €99/年，Forever 价待核实 |
 | [WebGL 液态玻璃组件库：Liquid Glass](../01-界面设计/组件/WebGL液态玻璃组件库-Liquid-Glass-2026-12-22.md) | iOS 26 式玻璃质感控件，WebGL 真折射加弹簧手感。 | shadcn registry 装源码；Agent 先装其 Skill | React 19+Tailwind v4；部分组件需 @ui-sdk 包；MIT |
+| [代码生成电影级发布视频 Skill：Cinetic Studio](../03-Codex能力/Skills/代码生成电影级发布视频Skill-Cinetic-Studio-2026-12-23.md) | 整片叙事与剪辑，脚本→动画→配乐→导出 | npx skills add 装 Skill 或 Codex 插件 | 本地渲染需 Python+FFmpeg；MIT |
+| [全本地语音工作室：VoiceStudio](../04-工具网站/开源项目/全本地语音工作室-VoiceStudio-2026-12-23.md) | 本地配音与克隆，素材不出机器 | 下载安装包，模型按需下；可接 MCP | 默认模型权重非商用，客户项目核许可 |
+| [Agent 工程系统：ECC](../03-Codex能力/Skills/Agent工程系统-ECC-2026-12-23.md) | 规划→验证→自审→记忆的工程循环 | 只从官方渠道装，挑单件借鉴 | 体量大勿全量覆盖既有规范 |
+| [设计师 Agent 技能集：MengTo Skills](../03-Codex能力/Skills/设计师Agent技能集-MengTo-Skills-2026-12-23.md) | 设计师验证过的页面与场景技法 | 挑单个 SKILL.md 喂 Codex | 按项目挑 1–3 个，勿整库装 |
 
 ## 品牌视觉与作品集
 
